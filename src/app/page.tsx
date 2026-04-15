@@ -519,6 +519,19 @@ export default function Home() {
                 </p>
               </a>
               <a
+                href={siteConfig.githubBlob("DEPLOY.md")}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-2xl border border-[var(--border)] bg-slate-50 p-5 transition hover:border-emerald-400/50 hover:bg-white dark:bg-slate-800/50"
+              >
+                <p className="text-xs font-bold uppercase text-slate-500">
+                  Vercel
+                </p>
+                <p className="mt-2 font-semibold text-slate-900 dark:text-white">
+                  `DEPLOY.md` — production hosting
+                </p>
+              </a>
+              <a
                 href={`${siteConfig.githubCurriculumTree}/marketing`}
                 target="_blank"
                 rel="noopener noreferrer"
