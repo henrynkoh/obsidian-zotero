@@ -28,6 +28,17 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000). The **home page** is the full interactive curriculum: scroll-spy **left sidebar** for every subsection, a **visual pipeline** (Zotero → Word), colorful feature cards, and a fixed **GitHub** button at the **bottom-right** linking to this repo.
 
+## See it on Vercel (production URL)
+
+This repo is ready for **[Vercel](https://vercel.com)** — Next.js is auto-detected.
+
+1. Go to **[vercel.com/new](https://vercel.com/new)** → **Import** → select **`henrynkoh/obsidian-zotero`**.
+2. Keep **root directory** `/` and deploy.
+
+Your live site will look like the local app (`npm run dev`), served over HTTPS on a `*.vercel.app` domain (or your custom domain).
+
+**Note:** If Vercel reports the **Hobby project limit** (200 projects), remove an old project or use another team/account—see [`DEPLOY.md`](DEPLOY.md).
+
 ## Quality checks
 
 ```bash
@@ -42,6 +53,7 @@ npm run build
 | [`docs/QUICKSTART.md`](docs/QUICKSTART.md) | Install, edit map, routes, deploy notes |
 | [`docs/MANUAL.md`](docs/MANUAL.md) | Operators, architecture, QA checklist, triage |
 | [`docs/TUTORIAL.md`](docs/TUTORIAL.md) | Step-by-step customization and deploy |
+| [`DEPLOY.md`](DEPLOY.md) | Vercel import, CLI, limits, optional env vars |
 
 ## Deploying (e.g. Vercel)
 
